@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отзывы — TeamPlay</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap">
+    <link rel="stylesheet" href="reviews.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a class="logo" href="../profile/profile.html">✦ TeamPlay</a>
+            <button class="burger" type="button">☰</button>
+            <nav class="nav">
+                <ul class="menu">
+                    <li><a href="../profile/profile.html">Анкета</a></li>
+                    <li><a href="../catalog/catalog.html">Дисциплины</a></li>
+                    <li><a href="../requests/requests.html">Заявки</a></li>
+                    <li><a href="../reviews/reviews.html" class="active">Отзывы</a></li>
+                </ul>
+            </nav>
+            <a class="button header-button" href="../requests/requests.html">Создать заявку</a>
+        </div>
+    </header>
+
+    <main class="container main">
+        <section class="page-head">
+            <div>
+                <h1>Отзывы и репутация</h1>
+                <p class="lead">Оценки помогают выбрать людей для игры и проектов.</p>
+            </div>
+            <button class="button open-review" type="button">Оставить отзыв</button>
+        </section>
+
+        <section class="stats">
+            <article class="card stat">
+                <p>Средняя оценка</p>
+                <b class="stat-average">—</b>
+            </article>
+            <article class="card stat">
+                <p>Всего отзывов</p>
+                <b class="stat-count">0</b>
+            </article>
+            <article class="card stat">
+                <p>Положительные · 4–5</p>
+                <b class="stat-positive">—</b>
+            </article>
+        </section>
+
+        <section class="reviews">
+            <div class="filters">
+                <button class="chip active" type="button" data-rating="all">Все оценки</button>
+                <button class="chip" type="button" data-rating="5">5</button>
+                <button class="chip" type="button" data-rating="4">4</button>
+                <button class="chip" type="button" data-rating="3">3</button>
+                <button class="chip" type="button" data-rating="2">2</button>
+                <button class="chip" type="button" data-rating="1">1</button>
+            </div>
+            <div class="review-list"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a class="logo" href="../profile/profile.html">✦ TeamPlay</a>
+            <p>Учебная версия. Анкета, заявки и отзывы хранятся в этом браузере.</p>
+        </div>
+    </footer>
+
+    <dialog class="modal review-modal">
+        <form class="modal-form review-form">
+            <h2>Оставить отзыв</h2>
+            <label class="field">Ник тиммейта <input name="player" placeholder="Alex_Shadow"></label>
+            <label class="field">Дисциплина <input name="game" placeholder="Counter-Strike 2"></label>
+            <label class="field">Оценка от 1 до 5 <input name="rating" type="number" min="1" max="5" value="5"></label>
+            <label class="field">Отзыв <textarea name="text" rows="3"></textarea></label>
+            <p class="error hide">Введи ник, дисциплину, оценку от 1 до 5 и текст отзыва.</p>
+            <div class="modal-buttons">
+                <button class="button" type="submit">Сохранить отзыв</button>
+                <button class="button button-quiet close-modal" type="button">Отмена</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="reviews.js"></script>
+</body>
+</html>

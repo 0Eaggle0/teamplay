@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дисциплины — TeamPlay</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap">
+    <link rel="stylesheet" href="catalog.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a class="logo" href="../profile/profile.html">✦ TeamPlay</a>
+            <button class="burger" type="button">☰</button>
+            <nav class="nav">
+                <ul class="menu">
+                    <li><a href="../profile/profile.html">Анкета</a></li>
+                    <li><a href="../catalog/catalog.html" class="active">Дисциплины</a></li>
+                    <li><a href="../requests/requests.html">Заявки</a></li>
+                    <li><a href="../reviews/reviews.html">Отзывы</a></li>
+                </ul>
+            </nav>
+            <a class="button header-button" href="../requests/requests.html">Создать заявку</a>
+        </div>
+    </header>
+
+    <main class="container main">
+        <section>
+            <h1>Игры, хакатоны и дисциплины</h1>
+            <p class="lead">Выбери направление и посмотри, какие команды ищут участников.</p>
+        </section>
+
+        <section class="toolbar">
+            <div class="filters">
+                <button class="chip active" type="button" data-type="all">Все</button>
+                <button class="chip" type="button" data-type="fps">FPS</button>
+                <button class="chip" type="button" data-type="moba">MOBA</button>
+                <button class="chip" type="button" data-type="coop">Кооператив</button>
+                <button class="chip" type="button" data-type="dev">Разработка</button>
+            </div>
+            <form class="search">
+                <input name="query" type="text" placeholder="Поиск игры или дисциплины">
+                <button class="button button-quiet" type="submit">Найти</button>
+            </form>
+        </section>
+
+        <p class="empty hide">Дисциплина не найдена. Попробуй другой запрос или выбери «Все».</p>
+
+        <div class="catalog-grid">
+            <article class="card game" data-type="fps">
+                <img class="cover" src="../img/cs2.jpg" alt="Counter-Strike 2">
+                <div class="game-body">
+                    <p class="tag">FPS · 5×5</p>
+                    <h2>Counter-Strike 2</h2>
+                    <p class="game-text">Командные матчи, тренировки и разбор раундов.</p>
+                    <button class="button choose-button" type="button">Моя дисциплина</button>
+                    <a class="link" href="../requests/requests.html">Смотреть заявки →</a>
+                </div>
+            </article>
+
+            <article class="card game" data-type="moba">
+                <img class="cover" src="../img/dota.jpg" alt="Dota 2">
+                <div class="game-body">
+                    <p class="tag">MOBA · 5×5</p>
+                    <h2>Dota 2</h2>
+                    <p class="game-text">Сыгранная пятёрка для рейтинга и командных лобби.</p>
+                    <button class="button choose-button" type="button">Моя дисциплина</button>
+                    <a class="link" href="../requests/requests.html">Смотреть заявки →</a>
+                </div>
+            </article>
+
+            <article class="card game" data-type="fps">
+                <img class="cover" src="../img/valorant.jpg" alt="Valorant">
+                <div class="game-body">
+                    <p class="tag">FPS · 5×5</p>
+                    <h2>Valorant</h2>
+                    <p class="game-text">Поиск игроков по роли агента и времени тренировок.</p>
+                    <button class="button choose-button" type="button">Моя дисциплина</button>
+                    <a class="link" href="../requests/requests.html">Смотреть заявки →</a>
+                </div>
+            </article>
+
+            <article class="card game" data-type="dev">
+                <div class="cover cover-text cover-ai">AI BATTLE</div>
+                <div class="game-body">
+                    <p class="tag">Хакатон</p>
+                    <h2>Хакатон AI Battle</h2>
+                    <p class="game-text">Команды для прототипов, моделей и презентаций.</p>
+                    <button class="button choose-button" type="button">Моя дисциплина</button>
+                    <a class="link" href="../requests/requests.html">Смотреть заявки →</a>
+                </div>
+            </article>
+
+            <article class="card game" data-type="coop">
+                <img class="cover" src="../img/cyberpunk.jpg" alt="Cyberpunk 2077">
+                <div class="game-body">
+                    <p class="tag">RPG · сообщество</p>
+                    <h2>Cyberpunk &amp; RPG Co-op</h2>
+                    <p class="game-text">Клуб для обсуждения RPG и поиска компании для кооперативных игр.</p>
+                    <button class="button choose-button" type="button">Моя дисциплина</button>
+                    <a class="link" href="../requests/requests.html">Смотреть заявки →</a>
+                </div>
+            </article>
+
+            <article class="card game" data-type="dev">
+                <div class="cover cover-text cover-jam">GAMEJAM</div>
+                <div class="game-body">
+                    <p class="tag">Геймдев</p>
+                    <h2>GameJam Indie</h2>
+                    <p class="game-text">Собери команду и сделай небольшую игру за джем.</p>
+                    <button class="button choose-button" type="button">Моя дисциплина</button>
+                    <a class="link" href="../requests/requests.html">Смотреть заявки →</a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a class="logo" href="../profile/profile.html">✦ TeamPlay</a>
+            <p>Учебная версия. Анкета, заявки и отзывы хранятся в этом браузере.</p>
+        </div>
+    </footer>
+
+    <script src="catalog.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анкета — TeamPlay</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap">
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a class="logo" href="../profile/profile.html">✦ TeamPlay</a>
+            <button class="burger" type="button">☰</button>
+            <nav class="nav">
+                <ul class="menu">
+                    <li><a href="../profile/profile.html" class="active">Анкета</a></li>
+                    <li><a href="../catalog/catalog.html">Дисциплины</a></li>
+                    <li><a href="../requests/requests.html">Заявки</a></li>
+                    <li><a href="../reviews/reviews.html">Отзывы</a></li>
+                </ul>
+            </nav>
+            <a class="button header-button" href="../requests/requests.html">Создать заявку</a>
+        </div>
+    </header>
+
+    <main class="container main">
+        <section class="hero">
+            <div class="intro">
+                <p class="eyebrow">Подбор команды</p>
+                <h1>Найди проверенных тиммейтов <b>для побед и проектов</b></h1>
+                <p class="lead">Заполни анкету, выбери дисциплину и откликнись на заявку команды.</p>
+                <div class="actions">
+                    <a class="button" href="../catalog/catalog.html">Выбрать дисциплину</a>
+                    <a class="button button-quiet" href="../requests/requests.html">Смотреть заявки</a>
+                </div>
+            </div>
+
+            <form class="card profile-form">
+                <div class="form-head">
+                    <div>
+                        <h2>Анкета игрока</h2>
+                        <p class="muted">Хранится в этом браузере.</p>
+                    </div>
+                    <div class="avatar">?</div>
+                </div>
+                <label class="field">Никнейм <input name="nickname" placeholder="Например, PixelFox"></label>
+                <label class="field">Роль <input name="role" placeholder="Капитан, дизайнер…"></label>
+                <div class="field">
+                    Уровень
+                    <div class="levels">
+                        <button class="chip level active" type="button" data-level="Новичок">Новичок</button>
+                        <button class="chip level" type="button" data-level="Любитель">Любитель</button>
+                        <button class="chip level" type="button" data-level="Опытный">Опытный</button>
+                    </div>
+                </div>
+                <label class="field">Когда удобно играть <input name="schedule" placeholder="Вечера по будням"></label>
+                <p class="muted">Основная дисциплина: <b class="my-game">не выбрана</b></p>
+                <p class="error hide">Заполни ник и роль.</p>
+                <p class="success hide">Профиль сохранён.</p>
+                <button class="button" type="submit">Сохранить профиль</button>
+            </form>
+        </section>
+
+        <section class="steps">
+            <article class="card step">
+                <div class="step-icon">◎</div>
+                <h2>Заполни профиль</h2>
+                <p>Укажи ник, роль и свой уровень.</p>
+            </article>
+            <article class="card step">
+                <div class="step-icon">✦</div>
+                <h2>Найди команду</h2>
+                <p>Выбери дисциплину и посмотри заявки.</p>
+            </article>
+            <article class="card step">
+                <div class="step-icon">☆</div>
+                <h2>Читай отзывы</h2>
+                <p>Узнай, как другие участники оценивают работу в команде.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a class="logo" href="../profile/profile.html">✦ TeamPlay</a>
+            <p>Учебная версия. Анкета, заявки и отзывы хранятся в этом браузере.</p>
+        </div>
+    </footer>
+
+    <script src="profile.js"></script>
+</body>
+</html>
